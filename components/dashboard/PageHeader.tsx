@@ -49,11 +49,11 @@ export function PageHeader({
           </p>
         </div>
         {stats?.length ? (
-          <div className="grid gap-3 sm:grid-cols-3">
+          <div className="flex flex-wrap gap-3 sm:grid sm:grid-cols-3">
             {stats.map((stat) => (
               <div
                 key={stat.label}
-                className="rounded-2xl border border-border bg-background/70 px-4 py-3"
+                className="flex-1 min-w-[120px] rounded-2xl border border-border bg-background/70 px-4 py-3"
               >
                 <p className="text-xs uppercase tracking-[0.16em] text-muted-foreground">
                   {stat.label}
@@ -64,7 +64,7 @@ export function PageHeader({
           </div>
         ) : null}
       </div>
-      {actions ? <div className="flex items-start justify-start lg:justify-end">{actions}</div> : null}
+      {actions ? <div className="flex w-full items-start justify-start lg:w-auto lg:justify-end">{actions}</div> : null}
     </section>
   );
 }

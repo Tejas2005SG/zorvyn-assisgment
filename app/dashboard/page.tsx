@@ -50,8 +50,8 @@ export default function DashboardPage() {
           { label: "Top category", value: topCategory?.[0] ?? "No spend yet" },
         ]}
         actions={
-          <div className="grid gap-3 sm:min-w-[280px]">
-            <Card className="rounded-2xl border-border bg-background/75">
+          <div className="grid w-full gap-3 sm:w-72">
+            <Card className="rounded-2xl border-border bg-background/75 min-w-0">
               <CardContent className="flex items-center justify-between gap-4 p-4">
                 <div>
                   <p className="text-xs uppercase tracking-[0.16em] text-muted-foreground">
@@ -87,11 +87,17 @@ export default function DashboardPage() {
       <StatsCards />
 
       <div className="grid gap-6 xl:grid-cols-[1.15fr_0.85fr]">
-        <BalanceTrendChart data={trend} />
-        <ExpensePieChart categories={expenseCategories} totalExpenses={mix.expense} />
+        <div className="min-w-0">
+          <BalanceTrendChart data={trend} />
+        </div>
+        <div className="min-w-0">
+          <ExpensePieChart categories={expenseCategories} totalExpenses={mix.expense} />
+        </div>
       </div>
 
-      <TransactionLedger limit={5} />
+      <div className="min-w-0">
+        <TransactionLedger limit={5} />
+      </div>
     </div>
   );
 }

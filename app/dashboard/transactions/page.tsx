@@ -35,8 +35,8 @@ export default function TransactionsPage() {
           { label: "Completed", value: `${mix.completed}` },
         ]}
         actions={
-          <div className="flex flex-col gap-3">
-            <Card className="rounded-2xl border-border bg-background/75">
+          <div className="flex w-full flex-col gap-3 sm:w-64">
+            <Card className="rounded-2xl border-border bg-background/75 min-w-0">
               <CardContent className="p-4">
                 <p className="text-xs uppercase tracking-[0.16em] text-muted-foreground">
                   Transaction count
@@ -56,7 +56,9 @@ export default function TransactionsPage() {
         }
       />
 
-      <TransactionLedger limit={20} />
+      <div className="min-w-0">
+        <TransactionLedger limit={20} />
+      </div>
     </div>
   );
 }

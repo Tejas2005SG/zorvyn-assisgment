@@ -64,8 +64,8 @@ export default function InsightsPage() {
           { label: "Pending items", value: String(mix.pending) },
         ]}
         actions={
-          <div className="grid gap-3 sm:min-w-[280px]">
-            <Card className="rounded-2xl border-border bg-background/75">
+          <div className="grid w-full gap-3 sm:w-72">
+            <Card className="rounded-2xl border-border bg-background/75 min-w-0">
               <CardContent className="flex items-center justify-between gap-4 p-4">
                 <div>
                   <p className="text-xs uppercase tracking-[0.16em] text-muted-foreground">
@@ -98,7 +98,9 @@ export default function InsightsPage() {
         }
       />
 
-      <InsightsPanel />
+      <div className="min-w-0">
+        <InsightsPanel />
+      </div>
     </div>
   );
 }
