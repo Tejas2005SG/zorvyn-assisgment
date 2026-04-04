@@ -9,6 +9,22 @@ A modern, interactive finance dashboard built with Next.js 16, React, and Tailwi
 
 ---
 
+<img width="1919" height="1090" alt="image" src="https://github.com/user-attachments/assets/935c81cf-8c20-4ea6-8eed-a6b18bf9a513" />
+
+
+---
+
+<img width="1919" height="1091" alt="image" src="https://github.com/user-attachments/assets/9c72e67d-4622-4a51-8a50-a551926b5345" />
+
+---
+
+<img width="1918" height="1088" alt="image" src="https://github.com/user-attachments/assets/3a51dff5-2b77-4da8-82c6-3d8c6dbe3f80" />
+
+---
+
+<img width="1919" height="1092" alt="image" src="https://github.com/user-attachments/assets/470ae8f7-4f40-4396-9492-3ea4848f2980" />
+
+---
 ## 🚀 Features
 
 ### 📊 Dashboard Overview
